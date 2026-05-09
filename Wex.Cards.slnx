@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Apps/">
+    <Project Path="Wex.Cards.AppHost/Wex.Cards.AppHost.csproj" />
+    <Project Path="Wex.Cards.Migrator/Wex.Cards.Migrator.csproj" />
+    <Project Path="Wex.Cards.Server/Wex.Cards.Server.csproj" />
+  </Folder>
+  <Folder Name="/Libs/">
+    <Project Path="Wex.Cards.Currencies/Wex.Cards.Currencies.csproj" />
+    <Project Path="Wex.Cards.Domain/Wex.Cards.Domain.csproj" />
+    <Project Path="Wex.Cards.Transactions/Wex.Cards.Transactions.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Wex.Cards.Currencies.IntegrationTests/Wex.Cards.Currencies.IntegrationTests.csproj" />
+    <Project Path="Wex.Cards.Currencies.UnitTests/Wex.Cards.Currencies.UnitTests.csproj" />
+    <Project Path="Wex.Cards.Transactions.UnitTests/Wex.Cards.Transactions.UnitTests.csproj" />
+  </Folder>
+</Solution>

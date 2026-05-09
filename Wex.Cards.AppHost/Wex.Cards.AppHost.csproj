@@ -1,0 +1,17 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.3.0">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <WarningsNotAsErrors>612,618,CS9042</WarningsNotAsErrors>
+    <UserSecretsId>6fd1ee90-e83c-41d0-9c83-04d464c165d8</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Aspire.Hosting.Sqlite" Version="13.1.1" />
+    <ProjectReference Include="..\Wex.Cards.Migrator\Wex.Cards.Migrator.csproj" />
+    <ProjectReference Include="..\Wex.Cards.Server\Wex.Cards.Server.csproj" />
+    <PackageReference Include="Aspire.Hosting.JavaScript" Version="13.3.0" />
+  </ItemGroup>
+</Project>

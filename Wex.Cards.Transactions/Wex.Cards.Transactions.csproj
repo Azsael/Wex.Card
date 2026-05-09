@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <WarningsNotAsErrors>612,618,CS9042</WarningsNotAsErrors>
+    <UserSecretsId>c4d9a3e7-2f11-4b8c-9d01-6e7f5a2c8d93</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+	  <InternalsVisibleTo Include="$(AssemblyName).UnitTests" />
+	  <InternalsVisibleTo Include="DynamicProxyGenAssembly2" />
+    <ProjectReference Include="..\Wex.Cards.Domain\Wex.Cards.Domain.csproj" />
+    <ProjectReference Include="..\Wex.Cards.Currencies\Wex.Cards.Currencies.csproj" />
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+  </ItemGroup>
+</Project>
